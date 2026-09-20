@@ -43,3 +43,8 @@ Hi, I'm **Erik Cupsa**, ex-Amazon engineer, CTO of Meuze, and the creator behind
 Built by **[ResuMax](https://resumax.ai/?utm_source=github&utm_medium=repo&utm_campaign=software-engineer-roadmaps)**, the AI career platform for software engineers. Learn the path, build the proof, land the role, and tailor your resume with the Atlas coach.
 
 <sub>This list is generated automatically from ResuMax's open data and refreshed on a schedule. Found an issue? Open an issue or PR.</sub>
+
+## 🔗 相关工具 / Related tools
+
+- [简历大师 Resume Master](https://markmiller1.github.io/resume-master/) — 免费、纯前端、隐私优先的在线简历生成器，8 套模板 + ATS 检测 + 64 页求职指南，数据不出本机
+- [awesome-resume-cn](https://github.com/markmiller1/awesome-resume-cn) — 中文免费简历资源精选清单（工具 / 模板 / 写作指南）
