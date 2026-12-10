@@ -4,7 +4,7 @@
 
 # Software Engineer Roadmaps
 
-Hi, I'm **Erik Cupsa**, ex-Amazon engineer, CTO of Meuze, and the creator behind **SWErikCodes** (YouTube, TikTok, Instagram). These are the roadmaps I wish I'd had starting out: 14 role paths for software engineers, 390 skills with 874 hand-picked resources, distilled from years shipping code and building teams.
+Curated by the **ResuMax** team: 14 role paths for software engineers, 390 skills with 874 hand-picked resources, distilled from real engineering hiring loops and career paths.
 
 **This is open source, and it's better with more brains on it.** Know a sharper resource or a step that's missing? Add your knowledge: open an [issue](../../issues/new) or send a pull request.
 

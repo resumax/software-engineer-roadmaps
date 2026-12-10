@@ -1,6 +1,6 @@
 # Contributing to Software Engineer Roadmaps
 
-This is a hand-curated list, started by **Erik Cupsa** (ex-Amazon, CTO of Meuze, creator of **SWErikCodes**) and open to anyone with knowledge to add. It is open source, so contributions are the whole point.
+This is a hand-curated list maintained by **ResuMax** and open to anyone with knowledge to add. It is open source, so contributions are the whole point.
 
 ## How to help
 
